@@ -27,7 +27,6 @@ These screenshots were captured from the running application in demo mode. They 
 | --- | --- |
 | ![LNHC Schedule sign-in screen](docs/screenshots/login.png) | ![Mobile volunteer schedule showing an empty month](docs/screenshots/mobile-schedule-empty.png) |
 
-## What it does
 
 ### Implemented in the application
 
